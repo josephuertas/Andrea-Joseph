@@ -235,7 +235,20 @@
       color: var(--palm-green);
     }
 
-    /* About Us Split Grid */
+    /* About Us Section with Old San Juan Cobblestone Backdrop */
+    .story-section {
+      background: linear-gradient(rgba(251, 248, 243, 0.82), rgba(251, 248, 243, 0.88)),
+                  url('vsjadoquines.jpg') center/cover no-repeat;
+    }
+
+    .story-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      box-shadow: var(--shadow);
+    }
+
     .story-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -254,12 +267,20 @@
     .story-text p {
       color: var(--text-muted);
       margin-bottom: 1.25rem;
-      font-size: 1.03rem;
+      font-size: 1.05rem;
+    }
+
+    .story-text p:last-child {
+      margin-bottom: 0;
     }
 
     @media (max-width: 768px) {
+      .story-card {
+        padding: 1.5rem;
+      }
       .story-grid {
         grid-template-columns: 1fr;
+        gap: 1.75rem;
       }
       .story-img {
         height: 340px;
@@ -676,21 +697,23 @@
   </header>
 
   <!-- About Us -->
-  <section id="story">
+  <section id="story" class="story-section">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Our Story</span>
         <h2>How We Got Here</h2>
       </div>
-      <div class="story-grid">
-        <img class="story-img" src="IMG_4474.jpg" alt="Andrea and Joseph">
-        <div class="story-text">
-          <p>
-            We first met in college, lost touch after graduation, then bumped into each other again a couple of years later at a mutual friend’s birthday party.
-          </p>
-          <p>
-            We went on our first date a week later and we’ve become inseparable ever since! As we’re taking the next step in our life together, we’re so happy and excited to celebrate our wedding day with you in Puerto Rico!
-          </p>
+      <div class="story-card">
+        <div class="story-grid">
+          <img class="story-img" src="b9441ae2-eea9-4ff1-b3f1-6ebdb1f6e6cd.jpg" alt="Andrea and Joseph">
+          <div class="story-text">
+            <p>
+              We first met in college, lost touch after graduation, then bumped into each other again a couple of years later at a mutual friend’s birthday party.
+            </p>
+            <p>
+              We went on our first date a week later and we’ve become inseparable ever since! As we’re taking the next step in our life together, we’re so happy and excited to celebrate our wedding day with you in Puerto Rico!
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -792,14 +815,11 @@
         <h2>Gallery</h2>
       </div>
       <div class="gallery-grid">
+        <div class="gallery-item" onclick="openLightbox('IMG_4474.jpg')">
+          <img src="IMG_4474.jpg" alt="Andrea and Joseph" loading="lazy">
+        </div>
         <div class="gallery-item" onclick="openLightbox('PXL_20240417_223344545.jpg')">
           <img src="PXL_20240417_223344545.jpg" alt="Andrea and Joseph" loading="lazy">
-        </div>
-        <div class="gallery-item" onclick="openLightbox('b9441ae2-eea9-4ff1-b3f1-6ebdb1f6e6cd.jpg')">
-          <img src="b9441ae2-eea9-4ff1-b3f1-6ebdb1f6e6cd.jpg" alt="Andrea and Joseph" loading="lazy">
-        </div>
-        <div class="gallery-item" onclick="openLightbox('vsjadoquines.jpg')">
-          <img src="vsjadoquines.jpg" alt="Old San Juan" loading="lazy">
         </div>
         <div class="gallery-item" onclick="openLightbox('catano.webp')">
           <img src="catano.webp" alt="Cataño Bay" loading="lazy">
